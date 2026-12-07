@@ -183,13 +183,37 @@
   ],
   "demos": [
     {
+      "id": "2129619321466798230",
+      "title": "Allowance: Onchain Guardrails for Agents",
+      "url": "https://x.com/Rahatcodes/status/2129619321466798230",
+      "videoUrl": "https://video.twimg.com/amplify_video/2129619094374690816/vid/avc1/1080x720/VayNWSgpULBeEL9C.mp4?tag=29",
+      "thumbnail": "x-2129619321466798230.jpg",
+      "platform": "x",
+      "date": "2026-12-06",
+      "duration": 231,
+      "description": "Onchain guardrails for agents that want to be autonomous and humans who want limits. Built with ENS, Uniswap and Bloxchain for ETHGlobal Agentic Markets.",
+      "links": [
+        {
+          "label": "Live",
+          "url": "https://allowance.rahatcodes.com/"
+        }
+      ]
+    },
+    {
       "id": "q8t7eP5GiK0",
       "title": "I Built a Claude Code Mod Where Every Agent Gets a Squishy",
       "url": "https://www.youtube.com/watch?v=q8t7eP5GiK0",
       "thumbnail": "yt-q8t7eP5GiK0.jpg",
       "platform": "youtube",
       "date": "2026-10-06",
-      "duration": 253
+      "duration": 253,
+      "description": "A companion mod for Claude Code: every agent gets a tiny pixel-art squishy you can watch, stop, redirect and collect.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Rahat-ch/squishys"
+        }
+      ]
     },
     {
       "id": "01BFvOKy_ro",
@@ -198,7 +222,14 @@
       "thumbnail": "yt-01BFvOKy_ro.jpg",
       "platform": "youtube",
       "date": "2026-09-25",
-      "duration": 457
+      "duration": 457,
+      "description": "A LiveKit voice support agent where Jev (TypeSafe) judges every turn for intent, frustration, wanting a human and manipulation, then plain-code rules route, escalate or hold the line on policy.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Rahat-ch/livekitjev"
+        }
+      ]
     },
     {
       "id": "2006049357607456852",

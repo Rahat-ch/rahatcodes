@@ -1,0 +1,69 @@
+{
+  "products": [
+    {
+      "id": "bento-anime",
+      "title": "Bento Anime",
+      "tagline": "Anime discovery for web, iOS and Android",
+      "description": "Describe a vibe, snap a picture of a scene, or browse what's airing, and Bento finds your next anime and where to stream it. Built end to end: catalog scrapers, API, web app and Expo mobile apps.",
+      "thumbnail": "bento-anime.jpg",
+      "year": "2025",
+      "platforms": ["Web", "iOS", "Android"],
+      "closedSource": true,
+      "links": [
+        { "kind": "website", "url": "https://bentoanime.com" },
+        { "kind": "app-store", "url": "https://apps.apple.com/us/app/bento-anime/id6794029159" },
+        { "kind": "google-play", "url": "https://play.google.com/store/apps/details?id=com.bentoanime.mobile" }
+      ]
+    },
+    {
+      "id": "allowance",
+      "title": "Allowance",
+      "tagline": "Onchain guardrails for AI agents",
+      "description": "Give your agent a budget, not your keys. It can pay and swap onchain by itself up to limits you set, and anything bigger waits for your approval. A smart contract enforces the rules, so they hold no matter what the agent is told. Built with ENS, Uniswap and Bloxchain for ETHGlobal Agentic Markets.",
+      "thumbnail": "allowance.jpg",
+      "year": "2026",
+      "platforms": ["Web"],
+      "links": [
+        { "kind": "website", "url": "https://allowance.rahatcodes.com" },
+        { "kind": "code", "url": "https://github.com/Rahat-ch/allowance" }
+      ]
+    },
+    {
+      "id": "vibe-eval",
+      "title": "Vibe Eval",
+      "tagline": "A blind taste test for language models",
+      "description": "Paste your own prompts, get answers from four models with the names hidden, and pick the one you like. Then see who wrote it, what it cost and how fast it was. Runs entirely in the browser.",
+      "thumbnail": "vibe-eval.jpg",
+      "year": "2026",
+      "platforms": ["Web"],
+      "links": [
+        { "kind": "website", "url": "https://vibe-eval.rahatcodes.com" },
+        { "kind": "code", "url": "https://github.com/Rahat-ch/vibe-eval" }
+      ]
+    },
+    {
+      "id": "motion-wallet",
+      "title": "Motion Wallet",
+      "tagline": "Self-custodial wallet for Movement Network",
+      "description": "A Chrome extension wallet for sending, swapping and bridging tokens on Movement, and connecting to Movement dApps.",
+      "thumbnail": "motion-wallet.jpg",
+      "platforms": ["Chrome extension"],
+      "closedSource": true,
+      "links": [
+        { "kind": "chrome-web-store", "url": "https://chromewebstore.google.com/detail/motion-wallet/lcicbbjcjidfcideckmacabjdfiiogfo" }
+      ]
+    }
+  ],
+  "agents": [
+    {
+      "id": "mike-ross",
+      "title": "Mike Ross",
+      "tagline": "AI agent for legal teams",
+      "description": "An agent that works alongside legal teams on contract review. Private deployment, so there's no public link; a case study is on the way.",
+      "thumbnail": "mike-ross.jpg",
+      "platforms": ["Private"],
+      "closedSource": true,
+      "caseStudy": "soon"
+    }
+  ]
+}

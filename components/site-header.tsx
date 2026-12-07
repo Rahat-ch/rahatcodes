@@ -15,6 +15,9 @@ export default function SiteHeader() {
           <Link href="/devrel" className="hover:text-foreground transition-colors">
             DevRel
           </Link>
+          <Link href="/shipped" className="hover:text-foreground transition-colors">
+            Shipped
+          </Link>
         </nav>
       </div>
     </header>

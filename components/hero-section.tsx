@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import Wordmark from "@/components/wordmark";
-import { Github, Linkedin, PlayCircle, Twitter } from "lucide-react";
+import { Github, Linkedin, PlayCircle, Rocket, Twitter } from "lucide-react";
 
 export default function HeroSection() {
   return (
@@ -26,6 +26,12 @@ export default function HeroSection() {
             <Link href="/devrel">
               <PlayCircle className="mr-2 h-4 w-4" />
               DevRel Portfolio
+            </Link>
+          </Button>
+          <Button variant="outline" size="lg" asChild>
+            <Link href="/shipped">
+              <Rocket className="mr-2 h-4 w-4" />
+              Shipped
             </Link>
           </Button>
           <Button variant="outline" size="lg" asChild>
