@@ -7,14 +7,14 @@ import shippedData from "@/data/shipped.json";
 
 export const metadata: Metadata = {
   title: "Shipped - Rahat Codes",
-  description: "Products, apps and AI agents built and shipped by Rahat Chowdhury.",
+  description: "Products, apps, AI agents and tools built and shipped by Rahat Chowdhury.",
 };
 
 const data = shippedData as ShippedData;
 
 const SECTIONS: { id: keyof ShippedData; title: string; description: string }[] = [
   { id: "products", title: "Products", description: "Apps and tools that real people use, on the web, in app stores and in the browser." },
-  { id: "agents", title: "Agents", description: "AI agents built for teams. Most run privately, so these come with write-ups instead of links." },
+  { id: "ai", title: "AI", description: "Agents and the tools around them, from private deployments for teams to open infrastructure for keeping agents in check." },
 ];
 
 export default function ShippedPage() {
@@ -29,7 +29,7 @@ export default function ShippedPage() {
               Shipped<span className="text-brand">.</span>
             </h1>
             <p className="mt-4 max-w-xl text-lg text-muted-foreground">
-              Things I&apos;ve built and put in front of users, from app store releases to private AI agents.
+              Things I&apos;ve built and put in front of users, from app store releases to AI agents and the tools around them.
             </p>
           </section>
         </div>

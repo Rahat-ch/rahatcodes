@@ -31,5 +31,5 @@ export interface ShippedItem {
 
 export interface ShippedData {
   products: ShippedItem[];
-  agents: ShippedItem[];
+  ai: ShippedItem[];
 }
