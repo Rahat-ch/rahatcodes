@@ -1,6 +1,20 @@
 {
   "products": [
     {
+      "id": "saff",
+      "title": "Saff",
+      "tagline": "Return to what you heard in prayer",
+      "description": "Saff listens to the congregational prayer on your iPhone and shows every surah and ayah the imam recited, with the Arabic and its meaning, so you can reflect after the salam. Recognition runs on device and works offline at the masjid, the audio is deleted once the ayahs are found, and there's no account, ads or analytics. Built on Tilawa for BuildGood 2026.",
+      "thumbnail": "saff.jpg",
+      "year": "2026",
+      "platforms": ["iOS"],
+      "links": [
+        { "kind": "website", "url": "https://trysaff.com" },
+        { "kind": "app-store", "url": "https://apps.apple.com/app/saff-prayer-companion/id6845892912" },
+        { "kind": "google-play", "soon": true }
+      ]
+    },
+    {
       "id": "bento-anime",
       "title": "Bento Anime",
       "tagline": "Anime discovery for web, iOS and Android",
@@ -13,19 +27,6 @@
         { "kind": "website", "url": "https://bentoanime.com" },
         { "kind": "app-store", "url": "https://apps.apple.com/us/app/bento-anime/id6794029159" },
         { "kind": "google-play", "url": "https://play.google.com/store/apps/details?id=com.bentoanime.mobile" }
-      ]
-    },
-    {
-      "id": "allowance",
-      "title": "Allowance",
-      "tagline": "Onchain guardrails for AI agents",
-      "description": "Give your agent a budget, not your keys. It can pay and swap onchain by itself up to limits you set, and anything bigger waits for your approval. A smart contract enforces the rules, so they hold no matter what the agent is told. Built with ENS, Uniswap and Bloxchain for ETHGlobal Agentic Markets.",
-      "thumbnail": "allowance.jpg",
-      "year": "2026",
-      "platforms": ["Web"],
-      "links": [
-        { "kind": "website", "url": "https://allowance.rahatcodes.com" },
-        { "kind": "code", "url": "https://github.com/Rahat-ch/allowance" }
       ]
     },
     {

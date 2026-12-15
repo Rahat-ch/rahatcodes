@@ -33,7 +33,7 @@ export default function ProjectCard({
   featured?: boolean;
   priority?: boolean;
 }) {
-  const primary = item.links?.[0];
+  const primary = item.links?.find((l) => l.url && !l.soon);
   const caseStudyUrl = item.caseStudy && item.caseStudy !== "soon" ? item.caseStudy : undefined;
   const href = caseStudyUrl ?? primary?.url;
   const external = !caseStudyUrl;
@@ -111,7 +111,13 @@ export default function ProjectCard({
                 Case study
               </a>
             )}
-            {item.links?.map((link) => (
+            {item.links?.map((link) =>
+              link.soon || !link.url ? (
+                <span key={link.kind} className="inline-flex items-center gap-1 text-sm text-muted-foreground">
+                  {link.label ?? LINK_LABEL[link.kind]}
+                  <span className="font-mono text-[10px] uppercase tracking-wider">soon</span>
+                </span>
+              ) : (
               <a
                 key={link.url}
                 href={link.url}
@@ -122,7 +128,8 @@ export default function ProjectCard({
                 {link.label ?? LINK_LABEL[link.kind]}
                 <ArrowUpRight className="h-3.5 w-3.5" />
               </a>
-            ))}
+              )
+            )}
           </div>
         )}
       </div>

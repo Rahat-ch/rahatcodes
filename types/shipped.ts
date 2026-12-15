@@ -2,7 +2,10 @@ export type ShippedLinkKind = "website" | "code" | "app-store" | "google-play" |
 
 export interface ShippedLink {
   kind: ShippedLinkKind;
-  url: string;
+  /** Leave out with soon: true for a store listing that isn't live yet. */
+  url?: string;
+  /** Shows the link as "<label> soon", not clickable. */
+  soon?: boolean;
   /** Overrides the default label for the kind. */
   label?: string;
 }

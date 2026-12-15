@@ -183,6 +183,27 @@
   ],
   "demos": [
     {
+      "id": "2132223972247036120",
+      "title": "Saff: Return to What You Heard in Prayer",
+      "url": "https://x.com/Rahatcodes/status/2132223972247036120",
+      "videoUrl": "https://video.twimg.com/amplify_video/2132223623968542720/vid/avc1/1920x1080/O0ErY-Grr3F9XUbO.mp4?tag=29",
+      "thumbnail": "x-2132223972247036120.jpg",
+      "platform": "x",
+      "date": "2026-12-13",
+      "duration": 235,
+      "description": "An iPhone app that listens during the congregational prayer and shows every ayah the imam recited, with the Arabic and its meaning, so you can reflect after. On device and offline. Built for BuildGood.",
+      "links": [
+        {
+          "label": "Website",
+          "url": "https://trysaff.com"
+        },
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/app/saff-prayer-companion/id6845892912"
+        }
+      ]
+    },
+    {
       "id": "2129619321466798230",
       "title": "Allowance: Onchain Guardrails for Agents",
       "url": "https://x.com/Rahatcodes/status/2129619321466798230",
